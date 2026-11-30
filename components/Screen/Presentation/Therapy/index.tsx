@@ -288,8 +288,8 @@ const ScreenPresentationTherapy = () => {
           cta={
             <div className="flex flex-col items-center gap-4">
               <P className="text-text-hint relative">
-                Une thérapie complète selon les préceptes d&apos;Elodie
-                Sueur-Montsenert
+                Une thérapie complète selon la formation d&apos;Elodie
+                Sueur-Monsenert
                 <Logo
                   alt=""
                   aria-hidden
@@ -321,7 +321,7 @@ const ScreenPresentationTherapy = () => {
               émotionnelle.
             </P>,
             <P key={3}>
-              J&apos;ai été formée par Elodie Sueur-Montsenert, créatrice du
+              J&apos;ai été formée par Elodie Sueur-Monsenert, créatrice du
               portrait thérapeutique et figure majeure du développement de la
               photo-thérapie en France. Cette formation certifiante me permet de
               vous proposer un accompagnement sérieux, structuré et respectueux
@@ -345,7 +345,7 @@ const ScreenPresentationTherapy = () => {
                 src={logoShapeTeal}
                 className="absolute bottom-0 left-0 translate-y-full rotate-180 pointer-events-none select-none"
               />
-              J&apos;ai été formée par Elodie Sueur-Montsenert,
+              J&apos;ai été formée par Elodie Sueur-Monsenert,
               <SpanUnderline variant="secondary">
                 créatrice du portrait thérapeutique
               </SpanUnderline>
@@ -353,7 +353,7 @@ const ScreenPresentationTherapy = () => {
             </div>
           }
           src={TODO}
-          alt="J'ai été formée par Elodie Sueur-Montsenert, créatrice du portrait thérapeutique et figure majeure du développement de la photo-thérapie en France"
+          alt="J'ai été formée par Elodie Sueur-Monsenert, créatrice du portrait thérapeutique et figure majeure du développement de la photo-thérapie en France"
         >
           <P>
             J&apos;ai moi-même eu recours à différentes thérapies pour prendre
@@ -365,7 +365,7 @@ const ScreenPresentationTherapy = () => {
             guider, à votre rhythme, vers votre propre libération émotionnelle.
           </P>
           <P>
-            J&apos;ai été formée par Elodie Sueur-Montsenert, créatrice du
+            J&apos;ai été formée par Elodie Sueur-Monsenert, créatrice du
             portrait thérapeutique et figure majeure du développement de la
             photo-thérapie en France.
             <Logo
@@ -414,7 +414,7 @@ const ScreenPresentationTherapy = () => {
           cta={
             <div className="flex flex-col items-center gap-4">
               <P className="text-text-hint relative">
-                Prenez rdv et faites le premier pas vers votre libération
+                Prenez rendez-vous et faites le premier pas vers votre libération
                 émotionnelle
                 <Logo
                   alt=""
