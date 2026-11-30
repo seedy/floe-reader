@@ -1,24 +1,18 @@
-import type { Meta, StoryFn } from "@storybook/nextjs";
+import type { Meta, StoryObj } from "@storybook/nextjs";
 import Button from "components/Button";
 import Toast from "components/Toast";
 import type { SyntheticEvent } from "react";
 import ToastProvider, { useToast } from ".";
 
-// More on default export: https://storybook.js.org/docs/react/writing-stories/introduction#default-export
-export default {
-  // More on argTypes: https://storybook.js.org/docs/react/api/argtypes
-  argTypes: {},
+const meta = {
   component: ToastProvider,
   subcomponents: { Toast },
   title: "Components/ToastProvider",
-} as Meta<typeof ToastProvider>;
+} satisfies Meta<typeof ToastProvider>;
 
-// More on component templates: https://storybook.js.org/docs/react/writing-stories/introduction#using-args
-const Template: StoryFn<typeof ToastProvider> = (args) => (
-  <ToastProvider {...args} />
-);
+export default meta;
 
-export const Default = Template.bind({});
+type Story = StoryObj<typeof meta>;
 
 const Consumer = () => {
   const addToast = useToast();
@@ -40,7 +34,8 @@ const Consumer = () => {
   );
 };
 
-// More on args: https://storybook.js.org/docs/react/writing-stories/args
-Default.args = {
-  children: <Consumer />,
+export const Default: Story = {
+  args: {
+    children: <Consumer />,
+  },
 };

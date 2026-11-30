@@ -1,20 +1,18 @@
-import type { Meta, StoryFn } from "@storybook/nextjs";
+import type { Meta, StoryObj } from "@storybook/nextjs";
 import P from "components/Typography/P";
 import { LOREM } from "constants/lorem";
 
-// More on default export: https://storybook.js.org/docs/react/writing-stories/introduction#default-export
-export default {
-  // More on argTypes: https://storybook.js.org/docs/react/api/argtypes
-  argTypes: {},
+const meta = {
   component: P,
   title: "Components/Typography/P",
-} as Meta<typeof P>;
+} satisfies Meta<typeof P>;
 
-// More on component templates: https://storybook.js.org/docs/react/writing-stories/introduction#using-args
-const Template: StoryFn<typeof P> = (args) => <P {...args} />;
+export default meta;
 
-export const Default = Template.bind({});
-// More on args: https://storybook.js.org/docs/react/writing-stories/args
-Default.args = {
-  children: LOREM.slice(0, 60),
+type Story = StoryObj<typeof meta>;
+
+export const Default: Story = {
+  args: {
+    children: LOREM.slice(0, 60),
+  },
 };

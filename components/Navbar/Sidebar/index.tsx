@@ -81,6 +81,11 @@ const Sidebar = ({ children, onOpenAutoFocus }: SidebarProps) => {
                 Portfolio
               </ButtonLink>
             </SlotTrack>
+            <SlotTrack name="click navbar link therapy">
+              <ButtonLink variant="link" href="/therapy">
+                Photo-thérapie
+              </ButtonLink>
+            </SlotTrack>
             <div className="flex w-full justify-center py-5">
               <Socials />
             </div>
