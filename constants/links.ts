@@ -16,3 +16,4 @@ export const TEL = "tel:0683988242";
 export const MAIN_CONTENT = "#main";
 export const CTA_PORTFOLIO = "#cta-portfolio";
 export const SERVICES = "#services";
+export const THERAPY_CERTIFICATION = "#certification";

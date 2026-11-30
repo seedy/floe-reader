@@ -1,6 +1,7 @@
 import BannerTags from "components/Banner/Tags";
 import ButtonLink from "components/Button/Link";
 import Carousel from "components/Carousel";
+import ImageZoomable from "components/Image/Zoomable";
 import Logo from "components/Logo";
 import ParallaxLeave from "components/ParallaxLeave";
 import Screen from "components/Screen";
@@ -11,17 +12,20 @@ import SlotTrack from "components/Slot/Track";
 import SocialsEmailOrApp from "components/Socials/EmailOrApp";
 import H1 from "components/Typography/H1";
 import H2 from "components/Typography/H2";
-import { CTA_PORTFOLIO, ZCAL_THERAPY } from "constants/links";
+import { THERAPY_CERTIFICATION, ZCAL_THERAPY } from "constants/links";
 import cn from "helpers/cn";
+import logoSide from "public/logo-side.svg";
 import therapy1 from "public/therapy-1.webp";
 import therapy2 from "public/therapy-2.webp";
 import therapy3 from "public/therapy-3.webp";
-import logoSide from "public/logo-side.svg";
+import therapyCertificate from "public/therapy-certificate.webp";
 import { Suspense } from "react";
 
 const hintClassName = "animate-appear opacity-0 animation-delay-2000";
 
 const TAGS = ["Thérapie", "Corps", "Trauma", "Regard", "Guérir"];
+
+const DEFAULT_HEIGHT = 427;
 
 const ScreenLandingTherapy = () => {
   return (
@@ -42,8 +46,10 @@ const ScreenLandingTherapy = () => {
         >
           <Slide
             headingTop={{
-              mobile: "Changer de regard sur soi, c'est déjà commencer à guérir",
-              desktop: "Changer de regard sur soi, c'est déjà commencer à guérir",
+              desktop:
+                "Changer de regard sur soi, c'est déjà commencer à guérir",
+              mobile:
+                "Changer de regard sur soi, c'est déjà commencer à guérir",
             }}
             src={therapy1}
             loading="eager"
@@ -51,9 +57,15 @@ const ScreenLandingTherapy = () => {
           />
           <Slide
             headingBottom={
-              <H1 color="white">Un traumatisme ne se choisit pas. Le chemin pour s&apos;en libérer, si</H1>
+              <H1 color="white">
+                Un traumatisme ne se choisit pas. Le chemin pour s&apos;en
+                libérer, si
+              </H1>
             }
-            headingTop={{ mobile: "Un traumatisme ne se choisit pas. Le chemin pour s'en libérer, si" }}
+            headingTop={{
+              mobile:
+                "Un traumatisme ne se choisit pas. Le chemin pour s'en libérer, si",
+            }}
             src={therapy2}
             loading="eager"
             alt=""
@@ -85,7 +97,10 @@ const ScreenLandingTherapy = () => {
           )}
         >
           <ParallaxLeave className="w-full">
-            <ScrollHint className={hintClassName} href={CTA_PORTFOLIO} />
+            <ScrollHint
+              className={hintClassName}
+              href={THERAPY_CERTIFICATION}
+            />
           </ParallaxLeave>
         </div>
         <Logo
@@ -111,7 +126,7 @@ const ScreenLandingTherapy = () => {
           </ButtonLink>
         </SlotTrack>
         <ParallaxLeave className="w-full">
-          <ScrollHint className={hintClassName} href={CTA_PORTFOLIO} />
+          <ScrollHint className={hintClassName} href={THERAPY_CERTIFICATION} />
         </ParallaxLeave>
       </div>
       {/* Banner Tags + Image */}
@@ -127,6 +142,18 @@ const ScreenLandingTherapy = () => {
           "lg:mx-10 lg:rounded-quote",
         )}
       >
+        <H2 id={THERAPY_CERTIFICATION.replace("#", "")}>
+          Formée et certifiée par{" "}
+          <span className="whitespace-nowrap">Élodie Sueur-Monsenert</span>
+        </H2>
+        <ImageZoomable
+          className="max-w-full"
+          placeholder="empty"
+          height={DEFAULT_HEIGHT}
+          zoom={2}
+          src={therapyCertificate}
+          alt="Certificat de formation « Thérapie par l'image & Photo-thérapie » de Floe Gaubert"
+        />
       </div>
     </Screen>
   );

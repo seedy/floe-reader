@@ -9,7 +9,7 @@ const Therapy = () => {
       <ScreenPresentationTherapy />
       <ScreenPresentationMe />
     </div>
-  )
-}
+  );
+};
 
 export default Therapy;
