@@ -10,7 +10,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   description: "Mentions légales du site vitrine",
-  title: "Floé Gaubert - Photographe, vidéaste et monteuse | Mentions legales",
+  title: "Floé Gaubert - Photographe, vidéaste et monteuse | Mentions légales",
 };
 
 const Legal = () => (
@@ -128,25 +128,25 @@ const Legal = () => (
     <P>
       L&apos;hébergeur du Site est la société{" "}
       <span className="font-bold">Vercel Inc.</span>, dont le siège social est
-      situé au 440 N Barranca Avenue #4133, Covina, CA 91723, Etats-Unis.
+      situé au 440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis.
     </P>
     <H2>Accès au site</H2>
     <div className="flex flex-col gap-6">
       <P>
         Le Site est normalement accessible, à tout moment, à l&apos;Utilisateur.
         <br />
-        Toutefois, l&apos;Editeur pourra, à tout moment, suspendre, limiter ou
+        Toutefois, l&apos;Éditeur pourra, à tout moment, suspendre, limiter ou
         interrompre le Site afin de procéder, notamment, à des mises à jour ou
         des modifications de son contenu.
         <br />
-        L&apos;Editeur ne pourra en aucun cas être tenu responsable des
+        L&apos;Éditeur ne pourra en aucun cas être tenu responsable des
         conséquences éventuelles de cette indisponibilité sur les activités de
         l&apos;Utilisateur.
       </P>
       <P>
         Toute utilisation, reproduction, diffusion, commercialisation,
         modification de toute ou partie du Site, sans autorisation expresse de
-        l&apos;Editeur est prohibée et pourra entraîner des actions et
+        l&apos;Éditeur est prohibée et pourra entraîner des actions et
         poursuites judiciaires telles que prévues par la règlementation en
         vigueur.
       </P>

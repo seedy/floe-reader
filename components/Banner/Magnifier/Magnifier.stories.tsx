@@ -18,7 +18,7 @@ export const Default: Story = {
     items: [
       {
         href: "https://fujifilm-x.com/fr-fr/products/cameras/x-s10/",
-        label: "Fujifilm XS-10",
+        label: "Fujifilm X-S10",
         src: fujixs10,
       },
       {

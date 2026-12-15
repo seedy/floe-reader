@@ -95,7 +95,7 @@ export const HoverLinkImage = ({
     <Image
       className={cn(
         "rounded-md",
-        "lg:absolute lg:z-1 left-1/2 top-1/2 transition-[opacity,rotate, scale] duration-500",
+        "lg:absolute lg:z-1 left-1/2 top-1/2 transition-[opacity,rotate,scale] duration-500",
         "lg:motion-safe:scale-0 lg:group-hover:scale-100",
         "lg:opacity-0 lg:group-hover:opacity-100",
         "lg:motion-safe:-rotate-12 lg:motion-safe:group-hover:rotate-12",

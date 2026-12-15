@@ -161,7 +161,7 @@ const ScreenLandingTherapy = () => {
           height={DEFAULT_HEIGHT}
           zoom={2}
           src={therapyCertificate}
-          alt="Certificat de formation « Thérapie par l'image & Photo-thérapie » de Floe Gaubert"
+          alt="Certificat de formation « Thérapie par l'image & Photo-thérapie » de Floé Gaubert"
         />
       </div>
     </Screen>

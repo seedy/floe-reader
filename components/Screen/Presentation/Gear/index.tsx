@@ -22,7 +22,7 @@ const ScreenPresentationGear = () => (
             items={[
               {
                 href: "https://fujifilm-x.com/fr-fr/products/cameras/x-s10/",
-                label: "Fujifilm XS-10",
+                label: "Fujifilm X-S10",
                 src: fujixs10,
               },
               {
@@ -37,7 +37,7 @@ const ScreenPresentationGear = () => (
               },
               {
                 href: "https://www.dji.com/fr/mini-4-pro",
-                label: "DJI mini 4 pro",
+                label: "DJI Mini 4 Pro",
                 src: djimini4pro,
               },
             ]}

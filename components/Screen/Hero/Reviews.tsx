@@ -62,7 +62,7 @@ const ReviewsHero = () => {
                   l&apos;avons tout naturellement sollicitée pour enrichir notre
                   base de données visuelles avec des photos, des shorts vidéo et
                   notre vidéo institutionnelle pour nos supports commerciaux,
-                  dossier de presse, chaine Youtube et site Internet.
+                  dossier de presse, chaîne YouTube et site Internet.
                   <br />
                   Floé a fait preuve, avec des acteurs peu expérimentés et pas
                   toujours dociles, de pédagogie et de patience, pour tirer le
@@ -142,10 +142,10 @@ const ReviewsHero = () => {
             </CardSlide>
             <CardSlide>
               <CardRoot>
-                <CardImage alt="Elodie Perrin" src={elodiePerrin}>
+                <CardImage alt="Élodie Perrin" src={elodiePerrin}>
                   <CardHeader>
                     <P className="font-bold" color="white">
-                      Elodie Perrin
+                      Élodie Perrin
                     </P>
                     <P color="white">Maman radieuse</P>
                   </CardHeader>

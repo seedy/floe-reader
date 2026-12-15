@@ -7,7 +7,7 @@ import cn from "helpers/cn";
 import type { ComponentProps, ReactNode } from "react";
 
 const toastVariants = cva(
-  "relative flex items-center justify-between gap-x-4 overflow-hidden rounded-mdbg-background p-4 outline-solid outline-2",
+  "relative flex items-center justify-between gap-x-4 overflow-hidden rounded-md bg-background p-4 outline-solid outline-2",
   {
     variants: {
       variant: {

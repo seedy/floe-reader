@@ -106,7 +106,7 @@ const ScreenPresentationTherapy = () => {
                   className="absolute top-0 left-0 -translate-x-full rotate-90 pointer-events-none select-none"
                 />
               </P>
-              <SlotTrack name="click presentation cta montage">
+              <SlotTrack name="click presentation cta therapy">
                 <ButtonLink
                   variant="contained"
                   color="primary"
@@ -117,7 +117,7 @@ const ScreenPresentationTherapy = () => {
               </SlotTrack>
             </div>
           }
-          alt="Je porte une attention particulière aux couleurs et ambiances que dégagent mes réalisations"
+          alt="La photo-thérapie est un accompagnement qui part du corps pour aller voir ce qui se joue plus profondément, dans votre coeur comme dans votre tête"
         >
           <P>
             La photo-thérapie est un accompagnement qui part du corps pour aller
@@ -186,7 +186,7 @@ const ScreenPresentationTherapy = () => {
                   className="absolute top-0 right-0 translate-x-full -translate-y-full rotate-270 pointer-events-none select-none"
                 />
               </P>
-              <SlotTrack name="click presentation cta photo">
+              <SlotTrack name="click presentation cta therapy">
                 <ButtonLink
                   variant="contained"
                   color="primary"
@@ -293,7 +293,7 @@ const ScreenPresentationTherapy = () => {
                   className="absolute bottom-0 right-0 translate-y-full rotate-90 pointer-events-none select-none"
                 />
               </P>
-              <SlotTrack name="click presentation cta photo">
+              <SlotTrack name="click presentation cta therapy">
                 <ButtonLink
                   variant="contained"
                   color="primary"
@@ -515,7 +515,7 @@ const ScreenPresentationTherapy = () => {
                   className="absolute top-0 right-0 translate-x-full -translate-y-full rotate-180 pointer-events-none select-none"
                 />
               </P>
-              <SlotTrack name="click presentation cta photo">
+              <SlotTrack name="click presentation cta therapy">
                 <ButtonLink
                   variant="contained"
                   color="primary"
@@ -534,11 +534,11 @@ const ScreenPresentationTherapy = () => {
             </P>,
             <P key={2}>
               C&apos;est pourquoi j&apos;ai aujourd&apos;hui à coeur de vous
-              guider, à votre rhythme, vers votre propre libération
+              guider, à votre rythme, vers votre propre libération
               émotionnelle.
             </P>,
             <P className="relative" key={3}>
-              J&apos;ai été formée par Elodie Sueur-Monsenert, créatrice du
+              J&apos;ai été formée par Élodie Sueur-Monsenert, créatrice du
               portrait thérapeutique et figure majeure du développement de la
               photo-thérapie en France. Cette formation certifiante me permet de
               vous proposer un accompagnement sérieux, structuré et respectueux
@@ -565,12 +565,12 @@ const ScreenPresentationTherapy = () => {
               J&apos;ai été formée par
               <br />
               <SpanUnderline variant="secondary">
-                Elodie Sueur-Monsenert
+                Élodie Sueur-Monsenert
               </SpanUnderline>
             </div>
           }
           src={presentationAccompagnement}
-          alt="J'ai été formée par Elodie Sueur-Monsenert, créatrice du portrait thérapeutique et figure majeure du développement de la photo-thérapie en France"
+          alt="J'ai été formée par Élodie Sueur-Monsenert, créatrice du portrait thérapeutique et figure majeure du développement de la photo-thérapie en France"
         >
           <P>
             J&apos;ai moi-même eu recours à différentes thérapies pour prendre
@@ -579,10 +579,10 @@ const ScreenPresentationTherapy = () => {
           </P>
           <P>
             C&apos;est pourquoi j&apos;ai aujourd&apos;hui à coeur de vous
-            guider, à votre rhythme, vers votre propre libération émotionnelle.
+            guider, à votre rythme, vers votre propre libération émotionnelle.
           </P>
           <P>
-            J&apos;ai été formée par Elodie Sueur-Monsenert, créatrice du
+            J&apos;ai été formée par Élodie Sueur-Monsenert, créatrice du
             portrait thérapeutique et figure majeure du développement de la
             photo-thérapie en France.
             <Logo
