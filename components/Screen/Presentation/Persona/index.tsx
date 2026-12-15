@@ -84,7 +84,7 @@ const ScreenPresentationPersona = () => {
           }
           cta={
             <div className="flex flex-col items-center self-center gap-4 relative">
-              <P className="text-text-hint">
+              <P className="text-text/80 text-center">
                 Parlons de ton projet audiovisuel !
               </P>
               <Logo
@@ -200,13 +200,13 @@ const ScreenPresentationPersona = () => {
           }
           summary={[
             <P key={1}>
-              Du short, à la vidéo courte, en passant par le reportage, je sais
+              Du short à la vidéo courte, en passant par le reportage, je sais
               orchestrer le tempo qui convient à ton besoin et au style de tes
               contenus.
             </P>,
             <P key={2} className="relative">
               Besoin d&apos;une aide temporaire pour assurer tes délais de
-              livraisons ? Je suis celle qu&apos;il te faut !
+              livraison ? Je suis celle qu&apos;il te faut !
               <Logo
                 alt=""
                 aria-hidden
@@ -223,7 +223,7 @@ const ScreenPresentationPersona = () => {
           src={presentationMontage}
           cta={
             <div className="flex flex-col items-center gap-4">
-              <P className="text-text-hint relative">
+              <P className="text-text/80 text-center relative">
                 Parlons de tes besoins en montage !
                 <Logo
                   alt=""
@@ -251,7 +251,7 @@ const ScreenPresentationPersona = () => {
             j&apos;ai choisi d&apos;explorer d&apos;autres styles de montage.
           </P>
           <P>
-            Du short, à la vidéo courte, en passant par le reportage, je sais
+            Du short à la vidéo courte, en passant par le reportage, je sais
             orchestrer le tempo qui convient à ton besoin et au style de tes
             contenus.
           </P>
@@ -281,7 +281,7 @@ const ScreenPresentationPersona = () => {
           </P>
           <P>
             Besoin d&apos;une aide temporaire pour assurer tes délais de
-            livraisons ou traiter une plus grande charge de travail ? Je suis
+            livraison ou traiter une plus grande charge de travail ? Je suis
             celle qu&apos;il te faut !
           </P>
           <P>
@@ -312,7 +312,7 @@ const ScreenPresentationPersona = () => {
           </P>
           <P>
             Passionnée par l&apos;étalonnage, je suis capable de créer une
-            ambiance visuelle qui reflète ton tempérament et à la hauteur de ta
+            ambiance visuelle qui reflète ton tempérament et est à la hauteur de ta
             créativité.
           </P>
           <P>
@@ -356,7 +356,7 @@ const ScreenPresentationPersona = () => {
           }
           cta={
             <div className="flex flex-col items-center gap-4">
-              <P className="text-text-hint relative">
+              <P className="text-text/80 text-center relative">
                 Parlons de ton projet photo !
                 <Logo
                   alt=""

@@ -27,7 +27,7 @@ const Privacy = () => (
             Sur la manière dont sont collectées leurs données personnelles. Sont
             considérées comme des données personnelles, toute information
             permettant d&apos;identifier un utilisateur.
-            <br />A ce titre, il peut s&apos;agir : de ses noms et prénoms, de
+            <br />À ce titre, il peut s&apos;agir : de ses noms et prénoms, de
             son âge, de son adresse postale ou email, de sa localisation ou
             encore de son adresse IP (liste non-exhaustive) ;
           </P>
@@ -202,7 +202,7 @@ const Privacy = () => (
           <P inline>Pages consultées sur le site ;</P>
         </li>
         <li>
-          <P inline>Clicks sur les divers liens et boutons du site ;</P>
+          <P inline>Clics sur les divers liens et boutons du site ;</P>
         </li>
         <li>
           <P inline>
@@ -258,7 +258,7 @@ const Privacy = () => (
       <ul className="list-inside list-disc">
         <li>
           <P inline>
-            Clicks sur les divers liens et boutons du site : lorsque vous
+            Clics sur les divers liens et boutons du site : lorsque vous
             intéragissez ;
           </P>
         </li>
@@ -300,8 +300,8 @@ const Privacy = () => (
     <H3>Hébergement des données non personnelles</H3>
     <div className="flex flex-col gap-6">
       <P>
-        Le site floegaubert.com est hebergé par Vercel Inc, dont le siège se
-        situe au 440 N Barranca Avenue #4133, Covina, CA 91723, Etats-Unis
+        Le site floegaubert.com est hébergé par Vercel Inc, dont le siège se
+        situe au 440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis
       </P>
     </div>
     <H3>Transmission des données non personnelles à des tiers</H3>
@@ -324,7 +324,7 @@ const Privacy = () => (
     <H2>Délégué à la protection des données</H2>
     <div className="flex flex-col gap-6">
       <P>
-        Le délégué à la protection des données est MONSIEUR CEDRIC DUPUIS,
+        Le délégué à la protection des données est MONSIEUR CÉDRIC DUPUIS,
         joignable à l&apos;adresse e-mail{" "}
         <ButtonLink
           inline
@@ -348,7 +348,7 @@ const Privacy = () => (
       <P>
         Tout utilisateur concerné par le traitement de ses données personnelles
         peut se prévaloir des droits suivants, en application du règlement
-        européen 2016/679 et de la Loi Informatique et Liberté (Loi 78-17 du 6
+        européen 2016/679 et de la Loi Informatique et Libertés (Loi 78-17 du 6
         janvier 1978) :
       </P>
       <ul className="list-inside list-disc">

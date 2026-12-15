@@ -133,11 +133,11 @@ const ScreenPresentationMe = () => {
           <P>
             De retour en France, j&apos;ai besoin d&apos;un nouveau départ.
             <br />
-            C&apos;est là, que j&apos;entame ma reconversion.
+            C&apos;est là que j&apos;entame ma reconversion.
           </P>
           <P>
             J&apos;ai investi dans un appareil photo numérique hybride - mon
-            Fujifilm XS-10 - qui me suit partout.
+            Fujifilm X-S10 - qui me suit partout.
             <br />
             J&apos;ai toujours adoré les photos qui suscitent l&apos;émotion !
           </P>

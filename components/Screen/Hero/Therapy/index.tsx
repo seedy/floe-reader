@@ -51,9 +51,9 @@ const ScreenHeroTherapy = () => {
                 <P className="text-center" color="white">
                   Toutes les grandes histoires commencent par une rencontre.
                 </P>
-                <P color="white">Quelle est la tienne ?</P>
+                <P color="white">Quelle est la vôtre ?</P>
               </div>
-              <P color="white">Prenons le temps de parler de ton projet !</P>
+              <P color="white">Prenons le temps de parler de vous !</P>
             </div>
             <div
               className={cn("hidden flex-col items-center gap-8", "lg:flex")}
@@ -68,7 +68,7 @@ const ScreenHeroTherapy = () => {
                 </ButtonLink>
               </SlotTrack>
               <P className="text-white/80">
-                Mon calendrier t&apos;est ouvert !
+                Mon calendrier vous est ouvert !
               </P>
             </div>
           </div>
@@ -106,7 +106,7 @@ const ScreenHeroTherapy = () => {
               Je prends rendez-vous
             </ButtonLink>
           </SlotTrack>
-          <P className="text-white/80">Mon calendrier t&apos;est ouvert !</P>
+          <P className="text-white/80">Mon calendrier vous est ouvert !</P>
         </div>
       </Screen>
     </div>

@@ -71,7 +71,7 @@ const ScreenLandingTherapy = () => {
               <H1 color="white">Le chemin pour s&apos;en libérer, si</H1>
             }
             headingTop={{
-              desktop: "Un trumatisme ne se choisit pas",
+              desktop: "Un traumatisme ne se choisit pas",
               mobile:
                 "Un traumatisme ne se choisit pas. Le chemin pour s'en libérer, si",
             }}
@@ -161,7 +161,7 @@ const ScreenLandingTherapy = () => {
           height={DEFAULT_HEIGHT}
           zoom={2}
           src={therapyCertificate}
-          alt="Certificat de formation « Thérapie par l'image & Photo-thérapie » de Floe Gaubert"
+          alt="Certificat de formation « Thérapie par l'image & Photo-thérapie » de Floé Gaubert"
         />
       </div>
     </Screen>

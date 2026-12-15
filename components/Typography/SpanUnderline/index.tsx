@@ -3,7 +3,7 @@ import cn from "helpers/cn";
 import type { ReactNode } from "react";
 
 const spanUnderlineVariants = cva(
-  "relative after:absolute after:bottom-0 after:left-1/2 after:h-2 after:w-[90%] after:-translate-x-1/2 after:rounded-mdafter:bg-size-[100%_100%] after:bg-no-repeat after:rounded-full",
+  "relative after:absolute after:bottom-0 after:left-1/2 after:h-2 after:w-[90%] after:-translate-x-1/2 after:bg-size-[100%_100%] after:bg-no-repeat after:rounded-full",
   {
     defaultVariants: {
       variant: "primary",

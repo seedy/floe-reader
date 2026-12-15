@@ -3,7 +3,6 @@ import { CopyIcon, EnvelopeClosedIcon, MixIcon } from "@radix-ui/react-icons";
 import Button from "components/Button";
 import {
   DropdownMenu,
-  DropdownMenuContent,
   DropdownMenuGroup,
   DropdownMenuItem,
   DropdownMenuLabel,
