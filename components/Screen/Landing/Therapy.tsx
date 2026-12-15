@@ -71,7 +71,7 @@ const ScreenLandingTherapy = () => {
               <H1 color="white">Le chemin pour s&apos;en libérer, si</H1>
             }
             headingTop={{
-              desktop: "Un trumatisme ne se choisit pas",
+              desktop: "Un traumatisme ne se choisit pas",
               mobile:
                 "Un traumatisme ne se choisit pas. Le chemin pour s'en libérer, si",
             }}

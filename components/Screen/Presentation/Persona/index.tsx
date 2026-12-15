@@ -84,7 +84,7 @@ const ScreenPresentationPersona = () => {
           }
           cta={
             <div className="flex flex-col items-center self-center gap-4 relative">
-              <P className="text-text-hint">
+              <P className="text-text/80 text-center">
                 Parlons de ton projet audiovisuel !
               </P>
               <Logo
@@ -223,7 +223,7 @@ const ScreenPresentationPersona = () => {
           src={presentationMontage}
           cta={
             <div className="flex flex-col items-center gap-4">
-              <P className="text-text-hint relative">
+              <P className="text-text/80 text-center relative">
                 Parlons de tes besoins en montage !
                 <Logo
                   alt=""
@@ -356,7 +356,7 @@ const ScreenPresentationPersona = () => {
           }
           cta={
             <div className="flex flex-col items-center gap-4">
-              <P className="text-text-hint relative">
+              <P className="text-text/80 text-center relative">
                 Parlons de ton projet photo !
                 <Logo
                   alt=""

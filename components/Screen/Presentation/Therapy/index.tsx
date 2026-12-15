@@ -96,8 +96,8 @@ const ScreenPresentationTherapy = () => {
           src={presentationCorps}
           cta={
             <div className="flex flex-col items-center gap-4">
-              <P className="text-text-hint relative">
-                Un premier rdv découverte ?
+              <P className="text-text/80 text-center relative">
+                Prenez ce premier rendez-vous, pour vous
                 <Logo
                   alt=""
                   aria-hidden
@@ -163,13 +163,6 @@ const ScreenPresentationTherapy = () => {
                 aria-hidden
                 placeholder="empty"
                 src={logoShapeTeal}
-                className="absolute top-0 left-0 -translate-y-full pointer-events-none select-none"
-              />
-              <Logo
-                alt=""
-                aria-hidden
-                placeholder="empty"
-                src={logoShapeLightGreen}
                 className="absolute top-0 right-0 -translate-y-full rotate-90 pointer-events-none select-none"
               />
               <Logo
@@ -177,27 +170,20 @@ const ScreenPresentationTherapy = () => {
                 aria-hidden
                 placeholder="empty"
                 src={logoShapeOrange}
-                className="absolute bottom-0 left-0 translate-y-full rotate-270 pointer-events-none select-none"
-              />
-              <Logo
-                alt=""
-                aria-hidden
-                placeholder="empty"
-                src={logoShapeGreen}
                 className="absolute bottom-0 right-0 translate-y-full rotate-180 pointer-events-none select-none"
               />
             </span>
           }
           cta={
             <div className="flex flex-col items-center gap-4">
-              <P className="text-text-hint relative">
+              <P className="text-text/80 text-center relative">
                 Prêt·e à commencer une thérapie ensemble ?
                 <Logo
                   alt=""
                   aria-hidden
                   placeholder="empty"
                   src={logoShapeGreen}
-                  className="absolute top-0 right-0 translate-x-full -translate-y-full rotate-180 pointer-events-none select-none"
+                  className="absolute top-0 right-0 translate-x-full -translate-y-full rotate-270 pointer-events-none select-none"
                 />
               </P>
               <SlotTrack name="click presentation cta photo">
@@ -276,49 +262,35 @@ const ScreenPresentationTherapy = () => {
         </Content>
         <Content
           title={
-            <span className="relative">
+            <span className="relative whitespace-nowrap">
               À qui s&apos;adresse cet accompagnement ?
               <Logo
                 alt=""
                 aria-hidden
                 placeholder="empty"
                 src={logoShapeTeal}
-                className="absolute top-0 left-0 -translate-y-full pointer-events-none select-none"
-              />
-              <Logo
-                alt=""
-                aria-hidden
-                placeholder="empty"
-                src={logoShapeLightGreen}
-                className="absolute top-0 right-0 -translate-y-full rotate-90 pointer-events-none select-none"
+                className="absolute top-0 left-0 rotate-180 -translate-y-full pointer-events-none select-none"
               />
               <Logo
                 alt=""
                 aria-hidden
                 placeholder="empty"
                 src={logoShapeOrange}
-                className="absolute bottom-0 left-0 translate-y-full rotate-270 pointer-events-none select-none"
-              />
-              <Logo
-                alt=""
-                aria-hidden
-                placeholder="empty"
-                src={logoShapeGreen}
-                className="absolute bottom-0 right-0 translate-y-full rotate-180 pointer-events-none select-none"
+                className="absolute bottom-0 left-0 translate-y-full pointer-events-none select-none"
               />
             </span>
           }
           cta={
             <div className="flex flex-col items-center gap-4">
-              <P className="text-text-hint relative">
+              <P className="text-text/80 relative text-center">
                 Prenez rendez-vous et faites le premier pas vers votre
                 libération émotionnelle
                 <Logo
                   alt=""
                   aria-hidden
                   placeholder="empty"
-                  src={logoShapeGreen}
-                  className="absolute bottom-0 right-0 translate-y-full rotate-180 pointer-events-none select-none"
+                  src={logoShapeTeal}
+                  className="absolute bottom-0 right-0 translate-y-full rotate-90 pointer-events-none select-none"
                 />
               </P>
               <SlotTrack name="click presentation cta photo">
@@ -339,13 +311,6 @@ const ScreenPresentationTherapy = () => {
               <br />
               Et <SpanUnderline>plus particulièrement</SpanUnderline> celles qui
               vivent :
-              <Logo
-                alt=""
-                aria-hidden
-                placeholder="empty"
-                src={logoShapeLightGreen}
-                className="absolute top-0 right-0 translate-y-full rotate-270 pointer-events-none select-none"
-              />
             </P>,
             <ul
               key={2}
@@ -407,11 +372,18 @@ const ScreenPresentationTherapy = () => {
                 aimeriez vous en libérer
               </li>
             </ul>,
-            <P key={5}>
+            <P className="relative" key={5}>
               La photo-thérapie <SpanUnderline>ne remplace pas</SpanUnderline>{" "}
               un suivi médical ou psychologique.
               <br />
               Elle peut venir le compléter et l&apos;enrichir.
+              <Logo
+                alt=""
+                aria-hidden
+                placeholder="empty"
+                src={logoShapeOrange}
+                className="absolute bottom-0 left-0 translate-y-full translate-x-full rotate-90 pointer-events-none select-none"
+              />
             </P>,
           ]}
           catcher={
@@ -492,14 +464,14 @@ const ScreenPresentationTherapy = () => {
               alt=""
               aria-hidden
               placeholder="empty"
-              src={logoShapeLightGreen}
+              src={logoShapeOrange}
               className="absolute bottom-0 left-0 -translate-x-full translate-y-full rotate-180 pointer-events-none select-none"
             />
           </P>
         </Content>
         <Content
           title={
-            <span className="relative">
+            <span className="relative whitespace-nowrap">
               Mon parcours
               <Logo
                 alt=""
@@ -533,7 +505,7 @@ const ScreenPresentationTherapy = () => {
           }
           cta={
             <div className="flex flex-col items-center gap-4">
-              <P className="text-text-hint relative">
+              <P className="text-text/80 text-center relative">
                 Une thérapie complète et éprouvée
                 <Logo
                   alt=""
