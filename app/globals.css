@@ -23,6 +23,17 @@
       transform: translateY(0.625rem);
     }
   }
+  --animate-dropdown: dropdown 100ms ease-in forwards;
+  @keyframes dropdown {
+    0% {
+      opacity: 0;
+      transform: translateY(0);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0.625rem);
+    }
+  }
   --animate-fold: fold 200ms linear forwards;
   @keyframes fold {
     0% {

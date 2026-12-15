@@ -16,7 +16,7 @@ type SlideHeadings =
         mobile: string;
         desktop: string;
       };
-      headingBottom?: never;
+      headingBottom?: ReactNode;
     };
 
 type SlideProps = Omit<ComponentProps<typeof Image>, "fill" | "sizes"> &
@@ -59,7 +59,7 @@ const Slide = ({ headingTop, headingBottom, alt, ...rest }: SlideProps) => {
       {headingBottom && (
         <div
           className={cn(
-            "absolute inset-x-0 bottom-0 z-1 hidden justify-end bg-linear-to-t from-black/70 px-5 py-2 lg:flex",
+            "absolute inset-x-0 bottom-0 z-1 hidden justify-end bg-linear-to-t from-black/70 px-8 py-2 lg:flex",
           )}
         >
           <div className="max-w-[34%]">{headingBottom}</div>

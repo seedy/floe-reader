@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import "./globals.css";
 import { SpeedInsights } from "@vercel/speed-insights/next";
-import Footer from "components/Footer";
 import Navbar from "components/Navbar";
 import ToastProvider from "components/Toast/Provider";
 import { MAIN_CONTENT } from "constants/links";
@@ -41,12 +40,11 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <LazyMotion features={domAnimation}>
             <main
               id={MAIN_CONTENT.replace("#", "")}
-              className="mb-32 flex grow flex-col lg:mt-16"
+              className="flex grow flex-col lg:mt-16"
             >
               {children}
             </main>
           </LazyMotion>
-          <Footer />
         </ToastProvider>
         <SpeedInsights />
       </body>

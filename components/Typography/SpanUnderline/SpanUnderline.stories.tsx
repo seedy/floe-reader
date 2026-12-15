@@ -1,21 +1,17 @@
-import type { Meta, StoryFn } from "@storybook/nextjs";
+import type { Meta, StoryObj } from "@storybook/nextjs";
 import SpanUnderline from "components/Typography/SpanUnderline";
 
-// More on default export: https://storybook.js.org/docs/react/writing-stories/introduction#default-export
-export default {
-  // More on argTypes: https://storybook.js.org/docs/react/api/argtypes
-  argTypes: {},
+const meta = {
   component: SpanUnderline,
   title: "Components/Typography/SpanUnderline",
-} as Meta<typeof SpanUnderline>;
+} satisfies Meta<typeof SpanUnderline>;
 
-// More on component templates: https://storybook.js.org/docs/react/writing-stories/introduction#using-args
-const Template: StoryFn<typeof SpanUnderline> = (args) => (
-  <SpanUnderline {...args} />
-);
+export default meta;
 
-export const Default = Template.bind({});
-// More on args: https://storybook.js.org/docs/react/writing-stories/args
-Default.args = {
-  children: "en ton nom",
+type Story = StoryObj<typeof meta>;
+
+export const Default: Story = {
+  args: {
+    children: "en ton nom",
+  },
 };

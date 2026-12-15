@@ -1,41 +1,43 @@
 import { CheckIcon } from "@radix-ui/react-icons";
-import type { Meta, StoryFn } from "@storybook/nextjs";
+import type { Meta, StoryObj } from "@storybook/nextjs";
 import { useRef } from "react";
 import IconButtonFloating from ".";
 
-// More on default export: https://storybook.js.org/docs/react/writing-stories/introduction#default-export
-export default {
-  // More on argTypes: https://storybook.js.org/docs/react/api/argtypes
-  argTypes: {},
+const meta = {
+  args: {
+    children: <CheckIcon />,
+    tooltip: "Floating",
+  },
   component: IconButtonFloating,
   title: "Components/IconButton/Floating",
-} as Meta<typeof IconButtonFloating>;
+} satisfies Meta<typeof IconButtonFloating>;
 
-// More on component templates: https://storybook.js.org/docs/react/writing-stories/introduction#using-args
-const Template: StoryFn<typeof IconButtonFloating> = (args) => (
-  <IconButtonFloating {...args} />
-);
+export default meta;
 
-export const Default = Template.bind({});
-// More on args: https://storybook.js.org/docs/react/writing-stories/args
-Default.args = {
-  children: <CheckIcon />,
-  tooltip: "Floating",
-};
+type Story = StoryObj<typeof meta>;
 
-export const WithContainer: StoryFn<typeof IconButtonFloating> = () => {
-  const container = useRef<HTMLDivElement | null>(null);
+export const Default: Story = {};
 
-  return (
-    <div className="flex flex-col">
-      <IconButtonFloating tooltip="FAB" container={container}>
-        <CheckIcon />
-      </IconButtonFloating>
-      <div className="h-svh flex items-center justify-center">First screen</div>
-      <div ref={container} className="h-svh flex items-center justify-center">
-        Second screen
+export const WithContainer: Story = {
+  args: {
+    tooltip: "FAB",
+  },
+  render: function WithContainer(args) {
+    const container = useRef<HTMLDivElement | null>(null);
+
+    return (
+      <div className="flex flex-col">
+        <IconButtonFloating {...args} container={container} />
+        <div className="h-svh flex items-center justify-center">
+          First screen
+        </div>
+        <div ref={container} className="h-svh flex items-center justify-center">
+          Second screen
+        </div>
+        <div className="h-svh flex items-center justify-center">
+          Third screen
+        </div>
       </div>
-      <div className="h-svh flex items-center justify-center">Third screen</div>
-    </div>
-  );
+    );
+  },
 };

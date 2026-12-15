@@ -1,18 +1,14 @@
-import type { Meta, StoryFn } from "@storybook/nextjs";
+import type { Meta, StoryObj } from "@storybook/nextjs";
 
 import SwipeHint from ".";
 
-// More on default export: https://storybook.js.org/docs/react/writing-stories/introduction#default-export
-export default {
-  // More on argTypes: https://storybook.js.org/docs/react/api/argtypes
-  argTypes: {},
+const meta = {
   component: SwipeHint,
   title: "Components/SwipeHint",
-} as Meta<typeof SwipeHint>;
+} satisfies Meta<typeof SwipeHint>;
 
-// More on component templates: https://storybook.js.org/docs/react/writing-stories/introduction#using-args
-const Template: StoryFn<typeof SwipeHint> = (args) => <SwipeHint {...args} />;
+export default meta;
 
-export const Default = Template.bind({});
-// More on args: https://storybook.js.org/docs/react/writing-stories/args
-Default.args = {};
+type Story = StoryObj<typeof meta>;
+
+export const Default: Story = {};
