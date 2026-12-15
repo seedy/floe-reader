@@ -4,7 +4,7 @@ import Screen from "components/Screen";
 import SlotTrack from "components/Slot/Track";
 import H2 from "components/Typography/H2";
 import P from "components/Typography/P";
-import { ZCAL_FIRST } from "constants/links";
+import { ZCAL_THERAPY } from "constants/links";
 import cn from "helpers/cn";
 import hero from "public/hero.webp";
 
@@ -62,7 +62,7 @@ const ScreenHeroTherapy = () => {
                 <ButtonLink
                   variant="contained"
                   color="secondary"
-                  href={ZCAL_FIRST}
+                  href={ZCAL_THERAPY}
                 >
                   Je prends rendez-vous
                 </ButtonLink>
@@ -101,24 +101,14 @@ const ScreenHeroTherapy = () => {
               full
               variant="contained"
               color="secondary"
-              href={ZCAL_FIRST}
+              href={ZCAL_THERAPY}
             >
               Je prends rendez-vous
             </ButtonLink>
           </SlotTrack>
           <P className="text-white/80">Mon calendrier t&apos;est ouvert !</P>
         </div>
-        {/* TODO: create <ReviewsTherapy /> */}
-        {/* <ReviewsHero /> */}
       </Screen>
-      {/* <Screen
-        className="lg:pb-8 flex flex-col gap-48"
-      >
-        <BgParallax className="h-svh relative">
-          <Image src={quoteBgParallax} fill alt="" />
-        </BgParallax>
-        <QuoteHero />
-      </Screen> */}
     </div>
   );
 };

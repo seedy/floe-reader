@@ -1,16 +1,25 @@
 "use client";
 
 import { CalendarIcon } from "@radix-ui/react-icons";
+import Button from "components/Button";
 import ButtonLink from "components/Button/Link";
 import ButtonLinkNext from "components/Button/Link/Next";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItemTrack,
+  DropdownMenuLabel,
+  DropdownMenuSeparator,
+  DropdownMenuTrigger,
+} from "components/DropdownMenu";
+import IconButton from "components/IconButton";
 import IconButtonHamburgerMenu from "components/IconButton/HamburgerMenu";
-import IconButtonLink from "components/IconButton/Link";
 import LogoFull from "components/Logo/Full";
 import Sidebar from "components/Navbar/Sidebar";
 import useAnimateOnScroll from "components/Navbar/useAnimateOnScroll";
 import SkipLink from "components/SkipLink";
 import SlotTrack from "components/Slot/Track";
-import { PORTFOLIO, SERVICES, ZCAL_FIRST } from "constants/links";
+import { PORTFOLIO, SERVICES, ZCAL_FIRST, ZCAL_THERAPY } from "constants/links";
 import cn from "helpers/cn";
 import Link from "next/link";
 import {
@@ -81,22 +90,68 @@ const Navbar = ({ className, ref: forwardedRef, ...props }: NavbarProps) => {
           </SlotTrack>
         </div>
         <div className="hidden lg:flex">
-          <SlotTrack name="click navbar cta first">
-            <ButtonLink variant="contained" href={ZCAL_FIRST}>
-              Je prends rendez-vous
-            </ButtonLink>
-          </SlotTrack>
+          <DropdownMenu>
+            <DropdownMenuTrigger asChild>
+              <Button variant="contained">Je prends rendez-vous</Button>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent loop className="z-9999">
+              <DropdownMenuLabel>Type de prestation</DropdownMenuLabel>
+              <DropdownMenuSeparator />
+              <DropdownMenuItemTrack name="click navbar cta first" asChild>
+                <ButtonLink
+                  variant="link"
+                  href={ZCAL_FIRST}
+                  className="justify-start"
+                  external
+                >
+                  Photo
+                </ButtonLink>
+              </DropdownMenuItemTrack>
+              <DropdownMenuItemTrack name="click navbar cta therapy" asChild>
+                <ButtonLink
+                  variant="link"
+                  href={ZCAL_THERAPY}
+                  className="justify-start"
+                  external
+                >
+                  Photo-thérapie
+                </ButtonLink>
+              </DropdownMenuItemTrack>
+            </DropdownMenuContent>
+          </DropdownMenu>
         </div>
         <div className="flex items-center gap-2 lg:hidden">
-          <SlotTrack name="click navbar icon first">
-            <IconButtonLink
-              tooltip="Prendre rendez-vous"
-              size="small"
-              href={ZCAL_FIRST}
-            >
-              <CalendarIcon />
-            </IconButtonLink>
-          </SlotTrack>
+          <DropdownMenu>
+            <DropdownMenuTrigger asChild>
+              <IconButton tooltip="Prendre rendez-vous" size="small">
+                <CalendarIcon />
+              </IconButton>
+            </DropdownMenuTrigger>
+            <DropdownMenuContent className="z-9999">
+              <DropdownMenuLabel>Type de prestation</DropdownMenuLabel>
+              <DropdownMenuSeparator />
+              <DropdownMenuItemTrack name="click navbar icon first" asChild>
+                <ButtonLink
+                  variant="link"
+                  className="justify-start"
+                  href={ZCAL_FIRST}
+                  external
+                >
+                  Photo
+                </ButtonLink>
+              </DropdownMenuItemTrack>
+              <DropdownMenuItemTrack name="click navbar icon therapy" asChild>
+                <ButtonLink
+                  variant="link"
+                  href={ZCAL_THERAPY}
+                  className="justify-start"
+                  external
+                >
+                  Photo-thérapie
+                </ButtonLink>
+              </DropdownMenuItemTrack>
+            </DropdownMenuContent>
+          </DropdownMenu>
           <Sidebar onOpenAutoFocus={onOpenAutoFocus}>
             <IconButtonHamburgerMenu tooltip="Menu" size="small" />
           </Sidebar>

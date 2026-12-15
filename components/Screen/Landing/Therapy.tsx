@@ -23,7 +23,18 @@ import { Suspense } from "react";
 
 const hintClassName = "animate-appear opacity-0 animation-delay-2000";
 
-const TAGS = ["Thérapie", "Corps", "Trauma", "Regard", "Guérir"];
+const TAGS = [
+  "Corps",
+  "Trauma",
+  "TCA",
+  "Addictions",
+  "Handicap",
+  "Dépression",
+  "VSS",
+  "Blocages",
+  "Rejet",
+  "Identité",
+];
 
 const DEFAULT_HEIGHT = 427;
 
@@ -57,12 +68,10 @@ const ScreenLandingTherapy = () => {
           />
           <Slide
             headingBottom={
-              <H1 color="white">
-                Un traumatisme ne se choisit pas. Le chemin pour s&apos;en
-                libérer, si
-              </H1>
+              <H1 color="white">Le chemin pour s&apos;en libérer, si</H1>
             }
             headingTop={{
+              desktop: "Un trumatisme ne se choisit pas",
               mobile:
                 "Un traumatisme ne se choisit pas. Le chemin pour s'en libérer, si",
             }}
@@ -88,7 +97,7 @@ const ScreenLandingTherapy = () => {
       >
         <div className="flex flex-col gap-[clamp(1rem,2vw,1.25rem)]">
           <H2 align="left">Floé Gaubert</H2>
-          <H2 align="left">Photographe photo-thérapeute</H2>
+          <H2 align="left">Photographe / Photo-thérapeute</H2>
         </div>
         <div
           className={cn(

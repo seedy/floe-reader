@@ -18,8 +18,8 @@ const FooterTherapy = () => (
       <div className="flex w-[inherit] flex-col gap-4">
         <div className="flex flex-col gap-2">
           <H2 align="left">Floé Gaubert</H2>
-          <H2 align="left">Photographe photo-thérapeute</H2>
-          <P className="hidden lg:mt-2 lg:block">
+          <H2 align="left">Photographe / Photo-thérapeute</H2>
+          <P className="hidden lg:mt-2 lg:block whitespace-nowrap">
             Certifiée par la formation d'Élodie Sueur-Monsenert
           </P>
         </div>

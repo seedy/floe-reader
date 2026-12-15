@@ -1,7 +1,3 @@
-import BannerMagnifier from "components/Banner/Magnifier";
-import BannerMagnifierPlayPauseIconButton from "components/Banner/Magnifier/PlayPause/IconButton";
-import BannerMagnifierPlayPauseProvider from "components/Banner/Magnifier/PlayPause/Provider";
-import SlotPlaying from "components/Banner/Magnifier/PlayPause/SlotPlaying";
 import Logo from "components/Logo";
 import Screen from "components/Screen";
 import Content from "components/Screen/Presentation/Content";
@@ -11,16 +7,12 @@ import H3 from "components/Typography/H3";
 import P from "components/Typography/P";
 import SpanUnderline from "components/Typography/SpanUnderline";
 import cn from "helpers/cn";
-import djimini4pro from "public/dji-mini4-pro.webp";
-import djirs3 from "public/dji-rs3.webp";
-import fujixs10 from "public/fuji-xs10.webp";
 import logoShapeGreen from "public/logo-shape-green.svg";
 import logoShapeLightGreen from "public/logo-shape-light-green.svg";
 import logoShapeOrange from "public/logo-shape-orange.svg";
 import logoShapeTeal from "public/logo-shape-teal.svg";
 import presentationAudiovisuel from "public/presentation-audiovisuel.webp";
 import presentationMoi from "public/presentation-moi.webp";
-import zoomh5 from "public/zoom-h5.webp";
 
 const ScreenPresentationMe = () => {
   return (
@@ -342,40 +334,6 @@ const ScreenPresentationMe = () => {
             />
           </P>
         </Content>
-      </div>
-      <div className="flex flex-col items-center gap-8">
-        <BannerMagnifierPlayPauseProvider defaultValue={true}>
-          <div className="flex gap-4">
-            <H2>Mon matériel</H2>
-            <BannerMagnifierPlayPauseIconButton />
-          </div>
-          <SlotPlaying>
-            <BannerMagnifier
-              items={[
-                {
-                  href: "https://fujifilm-x.com/fr-fr/products/cameras/x-s10/",
-                  label: "Fujifilm XS-10",
-                  src: fujixs10,
-                },
-                {
-                  href: "https://www.zoom-europe.com/en/handy-recorders/zoom-h5",
-                  label: "Zoom H5",
-                  src: zoomh5,
-                },
-                {
-                  href: "https://www.dji.com/fr/rs-3",
-                  label: "DJI RS-3",
-                  src: djirs3,
-                },
-                {
-                  href: "https://www.dji.com/fr/mini-4-pro",
-                  label: "DJI mini 4 pro",
-                  src: djimini4pro,
-                },
-              ]}
-            />
-          </SlotPlaying>
-        </BannerMagnifierPlayPauseProvider>
       </div>
       <div className="flex grow flex-col items-center gap-2.5 text-center">
         <H2>Rejoins mes réseaux pour suivre mes actualités</H2>
