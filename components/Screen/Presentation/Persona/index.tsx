@@ -39,7 +39,191 @@ const ScreenPresentationPersona = () => {
         <Content
           title={
             <span className="relative">
-              Un tournage sur-mesure pour les spots vidéo de ton entreprise
+              Tu prendras bien un shot de photo ?
+              <Logo
+                alt=""
+                aria-hidden
+                placeholder="empty"
+                src={logoShapeTeal}
+                className="absolute top-0 left-0 -translate-y-full pointer-events-none select-none"
+              />
+              <Logo
+                alt=""
+                aria-hidden
+                placeholder="empty"
+                src={logoShapeLightGreen}
+                className="absolute top-0 right-0 -translate-y-full rotate-90 pointer-events-none select-none"
+              />
+              <Logo
+                alt=""
+                aria-hidden
+                placeholder="empty"
+                src={logoShapeOrange}
+                className="absolute bottom-0 left-0 translate-y-full rotate-270 pointer-events-none select-none"
+              />
+              <Logo
+                alt=""
+                aria-hidden
+                placeholder="empty"
+                src={logoShapeGreen}
+                className="absolute bottom-0 right-0 translate-y-full rotate-180 pointer-events-none select-none"
+              />
+            </span>
+          }
+          cta={
+            <div className="flex flex-col items-center gap-4">
+              <P className="text-text/80 text-center relative">
+                Parlons de ton projet photo !
+                <Logo
+                  alt=""
+                  aria-hidden
+                  placeholder="empty"
+                  src={logoShapeGreen}
+                  className="absolute top-0 right-0 translate-x-full -translate-y-full rotate-180 pointer-events-none select-none"
+                />
+              </P>
+              <SlotTrack name="click presentation cta photo">
+                <ButtonLink
+                  variant="contained"
+                  color="primary"
+                  href={ZCAL_PHOTO}
+                >
+                  Je prends rendez-vous
+                </ButtonLink>
+              </SlotTrack>
+            </div>
+          }
+          summary={[
+            <P key={1}>
+              Transmettre un message et une émotion est le rôle essentiel de mes
+              photographies.
+            </P>,
+            <P key={2}>
+              Je capture les portraits qui te mettront en valeur, ainsi que ton
+              cadre quotidien.
+            </P>,
+            <P key={3}>
+              <span className="font-bold">Passe ta commande</span>, en tant que
+              digital nomade, je suis en mesure de prendre tes clichés sur la
+              route !
+            </P>,
+            <P key={4} className="relative">
+              Mes images sont aussi disponibles à l&apos;achat individuel ou
+              groupé.
+              <Logo
+                alt=""
+                aria-hidden
+                placeholder="empty"
+                src={logoShapeOrange}
+                className="absolute bottom-0 right-0 translate-y-full rotate-225 pointer-events-none select-none"
+              />
+            </P>,
+          ]}
+          catcher={
+            <div className="relative">
+              <Logo
+                alt=""
+                aria-hidden
+                placeholder="empty"
+                src={logoShapeTeal}
+                className="absolute bottom-0 left-0 translate-y-full rotate-180 pointer-events-none select-none"
+              />
+              Des photos de qualité qui te ressemblent, afin de mettre en avant{" "}
+              <SpanUnderline variant="secondary">ta personnalité</SpanUnderline>
+            </div>
+          }
+          src={presentationPhoto}
+          alt="Des photos de qualité qui te ressemblent, afin de mettre en avant ta personnalité"
+        >
+          <P>
+            Voyager grâce à une photo de paysage, ressentir des émotions
+            intenses à la vue d&apos;un simple cliché.
+            <br />
+            Voilà ce qui, pour moi, définit une photo réussie.
+            <br />
+            Transmettre un message et une émotion est le rôle essentiel de mes
+            photographies.
+          </P>
+          <H3 className="mb-2 mt-6">Shooting</H3>
+          <P>
+            Tu souhaites présenter{" "}
+            <span className="font-bold">
+              des photos de qualité qui te ressemblent, afin de mettre en avant
+              ta personnalité
+            </span>{" "}
+            ?
+          </P>
+          <P>
+            Je capture les portraits qui te mettront en valeur, ainsi que ton
+            cadre quotidien.
+            <br />
+            Je t&apos;accompagne et couvre tes évènements, sur toute la France
+            et l&apos;Europe.
+          </P>
+          <H3 className="mb-2 mt-6 relative inline-flex self-center">
+            Des images&nbsp;<SpanUnderline>à ta demande</SpanUnderline>
+            <Logo
+              alt=""
+              aria-hidden
+              placeholder="empty"
+              src={logoShapeLightGreen}
+              className="absolute bottom-0 left-0 -translate-x-full translate-y-full rotate-180 pointer-events-none select-none"
+            />
+          </H3>
+          <P>
+            Tu as un besoin spécifique et tu aimerais acquérir des photos
+            personnalisées, mais tu ne peux pas te déplacer ?
+            <br />
+            <span className="font-bold">Passe ta commande</span>, en tant que
+            digital nomade, je suis à même de prendre ces clichés sur la route !
+          </P>
+
+          <H3 className="mb-2 mt-6 relative flex self-center">
+            Mes images à la revente
+            <Logo
+              alt=""
+              aria-hidden
+              placeholder="empty"
+              src={logoShapeOrange}
+              className="absolute top-0 right-0 translate-x-full -translate-y-full rotate-90 pointer-events-none select-none"
+            />
+          </H3>
+          <P>
+            À l&apos;affût du moindre recoin de nature, j&apos;aime
+            photographier la plénitude et l&apos;immensité des paysages.
+            <br />
+            Grâce à mon boîtier, qui ne me quitte jamais et mon drone, je prends
+            plaisir à documenter mes voyages et mes passions.
+          </P>
+          <P className="relative">
+            Tu peux d&apos;ores et déjà retrouver mes photos sur mes réseaux ou
+            mon portfolio !
+            <Logo
+              alt=""
+              aria-hidden
+              placeholder="empty"
+              src={logoShapeTeal}
+              className="absolute bottom-0 left-0 translate-y-full rotate-90 pointer-events-none select-none"
+            />
+          </P>
+          <div className="flex w-full justify-center">
+            <Socials sources={PRESENTATION_SOCIAL_SOURCES} />
+          </div>
+          <P>
+            Certaines de mes images te font de l&apos;oeil ?
+            <br />
+            Elles sont disponibles à l&apos;achat individuel ou groupé, je
+            t&apos;invite à{" "}
+            <ButtonLink inline href={EMAIL} target="_blank">
+              m&apos;écrire
+            </ButtonLink>{" "}
+            pour en savoir plus.
+          </P>
+        </Content>
+        <Content
+          title={
+            <span className="relative">
+              Un shooting sur-mesure pour les contenus de ton entreprise
               <Logo
                 alt=""
                 aria-hidden
@@ -318,190 +502,6 @@ const ScreenPresentationPersona = () => {
           <P>
             Offrons à ton travail la visibilité qu&apos;il mérite sur les
             réseaux !
-          </P>
-        </Content>
-        <Content
-          title={
-            <span className="relative">
-              Tu prendras bien un shot de photo ?
-              <Logo
-                alt=""
-                aria-hidden
-                placeholder="empty"
-                src={logoShapeTeal}
-                className="absolute top-0 left-0 -translate-y-full pointer-events-none select-none"
-              />
-              <Logo
-                alt=""
-                aria-hidden
-                placeholder="empty"
-                src={logoShapeLightGreen}
-                className="absolute top-0 right-0 -translate-y-full rotate-90 pointer-events-none select-none"
-              />
-              <Logo
-                alt=""
-                aria-hidden
-                placeholder="empty"
-                src={logoShapeOrange}
-                className="absolute bottom-0 left-0 translate-y-full rotate-270 pointer-events-none select-none"
-              />
-              <Logo
-                alt=""
-                aria-hidden
-                placeholder="empty"
-                src={logoShapeGreen}
-                className="absolute bottom-0 right-0 translate-y-full rotate-180 pointer-events-none select-none"
-              />
-            </span>
-          }
-          cta={
-            <div className="flex flex-col items-center gap-4">
-              <P className="text-text/80 text-center relative">
-                Parlons de ton projet photo !
-                <Logo
-                  alt=""
-                  aria-hidden
-                  placeholder="empty"
-                  src={logoShapeGreen}
-                  className="absolute top-0 right-0 translate-x-full -translate-y-full rotate-180 pointer-events-none select-none"
-                />
-              </P>
-              <SlotTrack name="click presentation cta photo">
-                <ButtonLink
-                  variant="contained"
-                  color="primary"
-                  href={ZCAL_PHOTO}
-                >
-                  Je prends rendez-vous
-                </ButtonLink>
-              </SlotTrack>
-            </div>
-          }
-          summary={[
-            <P key={1}>
-              Transmettre un message et une émotion est le rôle essentiel de mes
-              photographies.
-            </P>,
-            <P key={2}>
-              Je capture les portraits qui te mettront en valeur, ainsi que ton
-              cadre quotidien.
-            </P>,
-            <P key={3}>
-              <span className="font-bold">Passe ta commande</span>, en tant que
-              digital nomade, je suis en mesure de prendre tes clichés sur la
-              route !
-            </P>,
-            <P key={4} className="relative">
-              Mes images sont aussi disponibles à l&apos;achat individuel ou
-              groupé.
-              <Logo
-                alt=""
-                aria-hidden
-                placeholder="empty"
-                src={logoShapeOrange}
-                className="absolute bottom-0 right-0 translate-y-full rotate-225 pointer-events-none select-none"
-              />
-            </P>,
-          ]}
-          catcher={
-            <div className="relative">
-              <Logo
-                alt=""
-                aria-hidden
-                placeholder="empty"
-                src={logoShapeTeal}
-                className="absolute bottom-0 left-0 translate-y-full rotate-180 pointer-events-none select-none"
-              />
-              Des photos de qualité qui te ressemblent, afin de mettre en avant{" "}
-              <SpanUnderline variant="secondary">ta personnalité</SpanUnderline>
-            </div>
-          }
-          src={presentationPhoto}
-          alt="Des photos de qualité qui te ressemblent, afin de mettre en avant ta personnalité"
-        >
-          <P>
-            Voyager grâce à une photo de paysage, ressentir des émotions
-            intenses à la vue d&apos;un simple cliché.
-            <br />
-            Voilà ce qui, pour moi, définit une photo réussie.
-            <br />
-            Transmettre un message et une émotion est le rôle essentiel de mes
-            photographies.
-          </P>
-          <H3 className="mb-2 mt-6">Shooting</H3>
-          <P>
-            Tu souhaites présenter{" "}
-            <span className="font-bold">
-              des photos de qualité qui te ressemblent, afin de mettre en avant
-              ta personnalité
-            </span>{" "}
-            ?
-          </P>
-          <P>
-            Je capture les portraits qui te mettront en valeur, ainsi que ton
-            cadre quotidien.
-            <br />
-            Je t&apos;accompagne et couvre tes évènements, sur toute la France
-            et l&apos;Europe.
-          </P>
-          <H3 className="mb-2 mt-6 relative inline-flex self-center">
-            Des images&nbsp;<SpanUnderline>à ta demande</SpanUnderline>
-            <Logo
-              alt=""
-              aria-hidden
-              placeholder="empty"
-              src={logoShapeLightGreen}
-              className="absolute bottom-0 left-0 -translate-x-full translate-y-full rotate-180 pointer-events-none select-none"
-            />
-          </H3>
-          <P>
-            Tu as un besoin spécifique et tu aimerais acquérir des photos
-            personnalisées, mais tu ne peux pas te déplacer ?
-            <br />
-            <span className="font-bold">Passe ta commande</span>, en tant que
-            digital nomade, je suis à même de prendre ces clichés sur la route !
-          </P>
-
-          <H3 className="mb-2 mt-6 relative flex self-center">
-            Mes images à la revente
-            <Logo
-              alt=""
-              aria-hidden
-              placeholder="empty"
-              src={logoShapeOrange}
-              className="absolute top-0 right-0 translate-x-full -translate-y-full rotate-90 pointer-events-none select-none"
-            />
-          </H3>
-          <P>
-            À l&apos;affût du moindre recoin de nature, j&apos;aime
-            photographier la plénitude et l&apos;immensité des paysages.
-            <br />
-            Grâce à mon boîtier, qui ne me quitte jamais et mon drone, je prends
-            plaisir à documenter mes voyages et mes passions.
-          </P>
-          <P className="relative">
-            Tu peux d&apos;ores et déjà retrouver mes photos sur mes réseaux ou
-            mon portfolio !
-            <Logo
-              alt=""
-              aria-hidden
-              placeholder="empty"
-              src={logoShapeTeal}
-              className="absolute bottom-0 left-0 translate-y-full rotate-90 pointer-events-none select-none"
-            />
-          </P>
-          <div className="flex w-full justify-center">
-            <Socials sources={PRESENTATION_SOCIAL_SOURCES} />
-          </div>
-          <P>
-            Certaines de mes images te font de l&apos;oeil ?
-            <br />
-            Elles sont disponibles à l&apos;achat individuel ou groupé, je
-            t&apos;invite à{" "}
-            <ButtonLink inline href={EMAIL} target="_blank">
-              m&apos;écrire
-            </ButtonLink>{" "}
-            pour en savoir plus.
           </P>
         </Content>
       </div>

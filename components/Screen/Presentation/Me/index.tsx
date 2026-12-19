@@ -335,7 +335,7 @@ const ScreenPresentationMe = () => {
           </P>
         </Content>
       </div>
-      <div className="flex grow flex-col items-center gap-2.5 text-center">
+      <div className="flex grow flex-col items-center gap-2.5 text-center p-6 border-y border-primary">
         <H2>Rejoins mes réseaux pour suivre mes actualités</H2>
         <Socials />
       </div>
