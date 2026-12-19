@@ -46,7 +46,7 @@ const ScreenLanding = () => {
         >
           <Slide
             headingTop={{
-              desktop: "Tes vidéos sur-mesure",
+              desktop: "Des shootings sur-mesure",
               mobile: "Réalisons les contenus qui feront parler de toi",
             }}
             src={landing1}
@@ -64,8 +64,8 @@ const ScreenLanding = () => {
           />
           <Slide
             headingTop={{
-              desktop: "Tes contenus au fil de mes voyages",
-              mobile: "Tes contenus au fil de mes voyages",
+              desktop: "La nature : mon terrain de jeu favori",
+              mobile: "La nature : mon terrain de jeu favori",
             }}
             src={landing3}
             alt=""
@@ -80,8 +80,8 @@ const ScreenLanding = () => {
           />
           <Slide
             headingTop={{
-              desktop: "Tes instants sublimés en photo",
-              mobile: "Tes instants sublimés en photo",
+              desktop: "Des photos professionnelles, pas conventionnelles !",
+              mobile: "Des photos professionnelles, pas conventionnelles !",
             }}
             src={landing5}
             alt=""

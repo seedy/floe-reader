@@ -55,6 +55,43 @@ const QuoteHero = () => (
       >
         <QuoteSlider>
           <QuoteSlide>
+            <HoverLinkRoot href={ZCAL_PHOTO}>
+              <QuoteItem
+                title={
+                  <HoverLinkContent>
+                    <H3>Reportage photo / Shooting</H3>
+                  </HoverLinkContent>
+                }
+                cta={
+                  <SlotTrack name="click quote button photo">
+                    <HoverLinkButton variant="outlined">
+                      Je prends rendez-vous
+                    </HoverLinkButton>
+                  </SlotTrack>
+                }
+                description={
+                  <HoverLinkContent>
+                    <P>
+                      Un reportage entièrement dédié à ton activité pour mettre
+                      en valeur ton savoir-faire et ton expertise.
+                      <br />
+                      Un shooting pour construire ton personal branding avec des
+                      photos pro qui te ressemblent.
+                    </P>
+                  </HoverLinkContent>
+                }
+                image={
+                  <HoverLinkImage
+                    src={quotePhotoPro}
+                    height={450}
+                    width={300}
+                    className="h-56.25 w-37.5"
+                  />
+                }
+              />
+            </HoverLinkRoot>
+          </QuoteSlide>
+          <QuoteSlide>
             <HoverLinkRoot href={ZCAL_SHORTS}>
               <QuoteItem
                 title={
@@ -122,43 +159,6 @@ const QuoteHero = () => (
                     height={300}
                     width={533}
                     className="h-37.5 w-66.5"
-                  />
-                }
-              />
-            </HoverLinkRoot>
-          </QuoteSlide>
-          <QuoteSlide>
-            <HoverLinkRoot href={ZCAL_PHOTO}>
-              <QuoteItem
-                title={
-                  <HoverLinkContent>
-                    <H3>Reportage photo / Shooting</H3>
-                  </HoverLinkContent>
-                }
-                cta={
-                  <SlotTrack name="click quote button photo">
-                    <HoverLinkButton variant="outlined">
-                      Je prends rendez-vous
-                    </HoverLinkButton>
-                  </SlotTrack>
-                }
-                description={
-                  <HoverLinkContent>
-                    <P>
-                      Un reportage entièrement dédié à ton activité pour mettre
-                      en valeur ton savoir-faire et ton expertise.
-                      <br />
-                      Un shooting pour construire ton personal branding avec des
-                      photos pro qui te ressemblent.
-                    </P>
-                  </HoverLinkContent>
-                }
-                image={
-                  <HoverLinkImage
-                    src={quotePhotoPro}
-                    height={450}
-                    width={300}
-                    className="h-56.25 w-37.5"
                   />
                 }
               />
