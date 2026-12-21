@@ -496,8 +496,8 @@ const ScreenPresentationPersona = () => {
           </P>
           <P>
             Passionnée par l&apos;étalonnage, je suis capable de créer une
-            ambiance visuelle qui reflète ton tempérament et est à la hauteur de ta
-            créativité.
+            ambiance visuelle qui reflète ton tempérament et est à la hauteur de
+            ta créativité.
           </P>
           <P>
             Offrons à ton travail la visibilité qu&apos;il mérite sur les

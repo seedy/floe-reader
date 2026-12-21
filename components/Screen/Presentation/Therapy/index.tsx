@@ -534,8 +534,7 @@ const ScreenPresentationTherapy = () => {
             </P>,
             <P key={2}>
               C&apos;est pourquoi j&apos;ai aujourd&apos;hui à coeur de vous
-              guider, à votre rythme, vers votre propre libération
-              émotionnelle.
+              guider, à votre rythme, vers votre propre libération émotionnelle.
             </P>,
             <P className="relative" key={3}>
               J&apos;ai été formée par Élodie Sueur-Monsenert, créatrice du

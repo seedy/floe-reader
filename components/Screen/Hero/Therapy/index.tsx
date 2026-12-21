@@ -67,9 +67,7 @@ const ScreenHeroTherapy = () => {
                   Je prends rendez-vous
                 </ButtonLink>
               </SlotTrack>
-              <P className="text-white/80">
-                Mon calendrier vous est ouvert !
-              </P>
+              <P className="text-white/80">Mon calendrier vous est ouvert !</P>
             </div>
           </div>
           <div
